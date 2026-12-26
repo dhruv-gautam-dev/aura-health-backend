@@ -1,6 +1,16 @@
 {
   "version": 1,
   "entries": {
+    "1be6892af5b160a1ebb26ba59e3651230e49c8133d8e1375733e43cd0172ef8d": {
+      "code_hash": "1be6892af5b160a1ebb26ba59e3651230e49c8133d8e1375733e43cd0172ef8d",
+      "file_path": "app/api/v1/endpoints/auth.py",
+      "qualname": "signup",
+      "status": "test_failed",
+      "reason": "ruff failed:\nE402 Module level import not at top of file\n  --> tests/test_auth_signup.py:12:1\n   |\n10 | sys.modules.setdefault('greenlet', MagicMock())\n11 |\n12 | from app.api.v1.endpoints.auth import signup\n   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nhelp: Move module level imports to top of file\n\nFound 1 error.",
+      "attempts": 3,
+      "timestamp": "2026-12-26T22:52:54.746432Z",
+      "branch": null
+    },
     "ba0ca0092c09bf677274cf55243b996ca92414cc4178d9520ca76915ae76dc62": {
       "code_hash": "ba0ca0092c09bf677274cf55243b996ca92414cc4178d9520ca76915ae76dc62",
       "file_path": "app/api/deps.py",
