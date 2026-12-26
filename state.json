@@ -30,6 +30,16 @@
       "attempts": 3,
       "timestamp": "2026-12-26T22:40:50.059475Z",
       "branch": null
+    },
+    "ca50c34471fb8716a202db488b021aea54fbf83aa479c1ac2077753086b37a92": {
+      "code_hash": "ca50c34471fb8716a202db488b021aea54fbf83aa479c1ac2077753086b37a92",
+      "file_path": "app/api/v1/endpoints/auth.py",
+      "qualname": "get_current_user_profile",
+      "status": "test_pr_open",
+      "reason": "The unit test covers normal user retrieval, the edge case where the user profile is missing in the database leading to a 404 HTTPException, and an empty/missing uid token data edge case. Async function execution uses asyncio.run and all database interactions are properly mocked.",
+      "attempts": 1,
+      "timestamp": "2026-12-26T23:23:03.251865Z",
+      "branch": "commit-chef/test-get-current-user-profile-ca50c344"
     }
   }
 }
