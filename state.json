@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "entries": {
+    "ba0ca0092c09bf677274cf55243b996ca92414cc4178d9520ca76915ae76dc62": {
+      "code_hash": "ba0ca0092c09bf677274cf55243b996ca92414cc4178d9520ca76915ae76dc62",
+      "file_path": "app/api/deps.py",
+      "qualname": "get_current_user_token",
+      "status": "test_failed",
+      "reason": "ruff failed:\nF401 [*] `unittest.mock.MagicMock` imported but unused\n --> tests/test_deps_get_current_user_token.py:3:27\n  |\n1 | from __future__ import annotations\n2 |\n3 | from unittest.mock import MagicMock, patch\n  |                           ^^^^^^^^^\n4 | import fastapi\n5 | import pytest\n  |\nhelp: Remove unused import: `unittest.mock.MagicMock`\n  |\n2 |\n  - from unittest.mock import MagicMock, patch\n3 + from unittest.mock import patch\n4 | import fastapi\n  |\n\nFound 1 error.\n[*] 1 fixable with `--fix`.",
+      "attempts": 3,
+      "timestamp": "2026-12-26T22:40:50.059475Z",
+      "branch": null
+    }
+  }
+}
