@@ -21,6 +21,16 @@
       "timestamp": "2026-12-26T23:01:25.514244Z",
       "branch": null
     },
+    "8da9c0635df8213d17a6fcfe28093cbc67a7623f59991e0fb01811f55419acc8": {
+      "code_hash": "8da9c0635df8213d17a6fcfe28093cbc67a7623f59991e0fb01811f55419acc8",
+      "file_path": "app/api/v1/endpoints/chat.py",
+      "qualname": "_fetch_medical_profile",
+      "status": "test_failed",
+      "reason": "pytest failed:\n============================= test session starts ==============================\nplatform linux -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/aura-health-backend/aura-health-backend\nplugins: anyio-4.16.0, cov-7.1.0\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n__________ ERROR collecting tests/test_chat_fetch_medical_profile.py ___________\ntests/test_chat_fetch_medical_profile.py:9: in <module>\n    from app.api.v1.endpoints.chat import _fetch_medical_profile  # noqa: E402\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\napp/api/v1/endpoints/chat.py:13: in <module>\n    from app.services.agent import aura_agent\napp/services/agent.py:20: in <module>\n    raise ValueError(\nE   ValueError: GEMINI_API_KEY environment variable is not set. The Aura AI agent cannot start without it.\n=========================== short test summary info ============================\nERROR tests/test_chat_fetch_medical_profile.py - ValueError: GEMINI_API_KEY environment variable is not set. The Aura AI agent cannot start without it.\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n=============================== 1 error in 1.43s ===============================",
+      "attempts": 3,
+      "timestamp": "2026-12-26T23:56:03.742180Z",
+      "branch": null
+    },
     "ba0ca0092c09bf677274cf55243b996ca92414cc4178d9520ca76915ae76dc62": {
       "code_hash": "ba0ca0092c09bf677274cf55243b996ca92414cc4178d9520ca76915ae76dc62",
       "file_path": "app/api/deps.py",
