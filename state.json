@@ -11,6 +11,16 @@
       "timestamp": "2026-12-26T22:52:54.746432Z",
       "branch": null
     },
+    "37b4b75d985998f0ab1f1b575cf9a38c2c1bdc36e5166f0943b7472f2fb36fff": {
+      "code_hash": "37b4b75d985998f0ab1f1b575cf9a38c2c1bdc36e5166f0943b7472f2fb36fff",
+      "file_path": "app/api/v1/endpoints/auth.py",
+      "qualname": "login",
+      "status": "test_failed",
+      "reason": "pytest failed:\n============================= test session starts ==============================\nplatform linux -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/aura-health-backend/aura-health-backend\nplugins: anyio-4.16.0, cov-7.1.0\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n__________________ ERROR collecting tests/test_auth_login.py ___________________\nImportError while importing test module '/home/runner/work/aura-health-backend/aura-health-backend/tests/test_auth_login.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/util/concurrency.py:75: in _initialize\n    from greenlet import greenlet\nE   ImportError: cannot import name 'greenlet' from 'greenlet' (unknown location)\n\nThe above exception was the direct cause of the following exception:\n/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntests/test_auth_login.py:18: in <module>\n    from app.api.v1.endpoints.auth import login  # noqa: E402\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\napp/api/v1/endpoints/auth.py:6: in <module>\n    from sqlalchemy.ext.asyncio import AsyncSession\n/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/ext/asyncio/__init__.py:28: in <module>\n    concurrency._concurrency_shim._initialize()\n/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/util/concurrency.py:83: in _initialize\n    raise ImportError(_ERROR_MESSAGE) from e\nE   ImportError: The SQLAlchemy asyncio module requires that the Python 'greenlet' library is installed.  In order to ensure this dependency is available, use the 'sqlalchemy[asyncio]' install target:  'pip install sqlalchemy[asyncio]'\n=========================== short test summary info ============================\nERROR tests/test_auth_login.py\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n=============================== 1 error in 0.89s ===============================",
+      "attempts": 3,
+      "timestamp": "2026-12-26T23:01:25.514244Z",
+      "branch": null
+    },
     "ba0ca0092c09bf677274cf55243b996ca92414cc4178d9520ca76915ae76dc62": {
       "code_hash": "ba0ca0092c09bf677274cf55243b996ca92414cc4178d9520ca76915ae76dc62",
       "file_path": "app/api/deps.py",
