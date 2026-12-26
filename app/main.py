@@ -1,7 +1,7 @@
 import logging
 import subprocess
 
-from fastapi import FastAPI, Request
+from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import text
 from app.api.v1.router import router
@@ -10,10 +10,10 @@ from app.core.logging_config import setup_logging
 
 # These imports force SQLAlchemy to "see" your models before the app starts.
 # Without this, you get "KeyError: Doctor" because the model isn't registered.
-from app.models.user import User
-from app.models.doctor import Doctor
-from app.models.medication import Medication
-from app.models.user_calendar_token import UserCalendarToken
+from app.models.user import User  # noqa: F401
+from app.models.doctor import Doctor  # noqa: F401
+from app.models.medication import Medication  # noqa: F401
+from app.models.user_calendar_token import UserCalendarToken  # noqa: F401
 
 # Initialise logging before anything else
 setup_logging()

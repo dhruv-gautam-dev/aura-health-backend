@@ -5,7 +5,6 @@ Instead of an external OCR service, we pass image/PDF bytes directly to
 Gemini and ask it to return structured JSON — no extra API costs.
 """
 
-import base64
 import json
 import logging
 

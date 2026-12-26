@@ -1,4 +1,4 @@
-﻿"""Health Records upload endpoint — /api/v1/health-records"""
+"""Health Records upload endpoint — /api/v1/health-records"""
 
 import copy
 import logging
@@ -33,7 +33,7 @@ def _generate_document_title(extraction: dict, file_name: Optional[str]) -> str:
     diagnoses = extraction.get("diagnoses", [])
 
     if labs:
-        test_lower = [l.get("test_name", "").lower() for l in labs]
+        test_lower = [lab.get("test_name", "").lower() for lab in labs]
         if any("hba1c" in t or "glycated" in t or "fasting blood sugar" in t or "fbs" == t.strip() for t in test_lower):
             return "Diabetes Panel Report"
         if any("cholesterol" in t or "ldl" in t or "hdl" in t or "triglyceride" in t for t in test_lower):

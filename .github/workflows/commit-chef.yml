@@ -1,0 +1,28 @@
+name: commit-chef
+
+on:
+  schedule:
+    - cron: "47 22 * * *" # 4:17 AM IST daily (off-peak)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Test without pushing or opening a PR"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  optimize:
+    uses: dhruv-gautam-dev/commit-chef/.github/workflows/optimize.yml@main
+    with:
+      dry_run: ${{ inputs.dry_run || false }}
+      base_branch: main
+      python_version: "3.11"
+      skip_if_pr_open: false
+    secrets:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      OPENAI_MODEL: ${{ secrets.OPENAI_MODEL }}
+      OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL }}

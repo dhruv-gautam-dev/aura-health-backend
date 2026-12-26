@@ -19,7 +19,6 @@ from __future__ import annotations
 
 import logging
 from datetime import date
-from typing import Optional
 
 from sqlalchemy import or_
 from sqlalchemy.future import select

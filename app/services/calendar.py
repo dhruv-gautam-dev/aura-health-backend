@@ -1,4 +1,4 @@
-﻿"""
+"""
 Google Calendar service — per-user OAuth token management and event operations.
 
 Architecture:
@@ -16,7 +16,8 @@ from __future__ import annotations
 import base64
 import hashlib
 import logging
-from datetime import datetime, timezone
+import re as _re
+from datetime import datetime
 from typing import Optional
 
 from cryptography.fernet import Fernet
@@ -163,8 +164,6 @@ def _build_credentials(access_token: str, refresh_token: str, expiry: Optional[d
 # Calendar API operations
 # ---------------------------------------------------------------------------
 
-import re as _re
-
 
 def _parse_frequency(frequency: str) -> tuple[str, int]:
     """
@@ -202,9 +201,12 @@ def _parse_frequency(frequency: str) -> tuple[str, int]:
             return "RRULE:FREQ=DAILY", n
 
     # BID / TID / QID (Latin pharmacy shorthand)
-    if _re.search(r'\bbid\b', f): return "RRULE:FREQ=DAILY", 2
-    if _re.search(r'\btid\b', f): return "RRULE:FREQ=DAILY", 3
-    if _re.search(r'\bqid\b', f): return "RRULE:FREQ=DAILY", 4
+    if _re.search(r'\bbid\b', f):
+        return "RRULE:FREQ=DAILY", 2
+    if _re.search(r'\btid\b', f):
+        return "RRULE:FREQ=DAILY", 3
+    if _re.search(r'\bqid\b', f):
+        return "RRULE:FREQ=DAILY", 4
 
     # "every N hours" → doses = 24/N
     m = _re.search(r'every\s+(\d+)\s*hours?', f)
@@ -228,8 +230,10 @@ def _parse_frequency(frequency: str) -> tuple[str, int]:
     if m:
         return f"RRULE:FREQ=WEEKLY;INTERVAL={m.group(1)}", 1
 
-    if _re.search(r'\bweekly\b', f):  return "RRULE:FREQ=WEEKLY", 1
-    if _re.search(r'\bmonthly\b', f): return "RRULE:FREQ=MONTHLY", 1
+    if _re.search(r'\bweekly\b', f):
+        return "RRULE:FREQ=WEEKLY", 1
+    if _re.search(r'\bmonthly\b', f):
+        return "RRULE:FREQ=MONTHLY", 1
 
     # Default: once daily
     return "RRULE:FREQ=DAILY", 1
