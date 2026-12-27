@@ -31,6 +31,16 @@
       "timestamp": "2026-12-26T23:56:03.742180Z",
       "branch": null
     },
+    "8ffffce7f2c280325473823c098cb290da3e0cffdb92bfd62790fe520d92d74b": {
+      "code_hash": "8ffffce7f2c280325473823c098cb290da3e0cffdb92bfd62790fe520d92d74b",
+      "file_path": "app/api/v1/endpoints/chat.py",
+      "qualname": "run_chat",
+      "status": "test_failed",
+      "reason": "ruff failed:\nF821 Undefined name `os`\n --> tests/test_chat_run_chat.py:3:1\n  |\n1 | from __future__ import annotations\n2 |\n3 | os.environ.setdefault(\"GEMINI_API_KEY\", \"test-gemini-api-key\")\n  | ^^\n4 |\n5 | import asyncio  # noqa: E402\n  |\n\nFound 1 error.",
+      "attempts": 3,
+      "timestamp": "2026-12-27T01:58:50.332796Z",
+      "branch": null
+    },
     "ba0ca0092c09bf677274cf55243b996ca92414cc4178d9520ca76915ae76dc62": {
       "code_hash": "ba0ca0092c09bf677274cf55243b996ca92414cc4178d9520ca76915ae76dc62",
       "file_path": "app/api/deps.py",
