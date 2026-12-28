@@ -60,6 +60,16 @@
       "attempts": 1,
       "timestamp": "2026-12-26T23:47:14.422520Z",
       "branch": null
+    },
+    "cf26c2d8383c3a69236843a72d93ab8e7d11f0046b43950121846543a03257b2": {
+      "code_hash": "cf26c2d8383c3a69236843a72d93ab8e7d11f0046b43950121846543a03257b2",
+      "file_path": "app/api/v1/endpoints/health_records.py",
+      "qualname": "_generate_document_title",
+      "status": "test_pr_open",
+      "reason": "Tested normal extraction paths (direct titles, lab categories like diabetes/lipid/thyroid/kidney/liver/cbc/vitamins, medications, diagnoses), edge cases (empty dicts, single/multiple counts), file name cleanup with various extensions, and environment setup for imports.",
+      "attempts": 1,
+      "timestamp": "2026-12-28T02:26:52.692385Z",
+      "branch": "commit-chef/test-generate-document-title-cf26c2d8"
     }
   }
 }
