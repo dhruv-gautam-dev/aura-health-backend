@@ -90,6 +90,16 @@
       "attempts": 3,
       "timestamp": "2026-12-30T03:04:23.893191Z",
       "branch": null
+    },
+    "fbece9bb54cc1580f30db2988dd15eeaeae30dccf5baa7b63aa95eacb4d84de6": {
+      "code_hash": "fbece9bb54cc1580f30db2988dd15eeaeae30dccf5baa7b63aa95eacb4d84de6",
+      "file_path": "app/api/v1/endpoints/health_records.py",
+      "qualname": "list_uploads",
+      "status": "test_pr_open",
+      "reason": "Covered normal records with lab matching, empty medical profile and unlinked labs, and missing document title fallback generation using synchronous test wrappers around async run.",
+      "attempts": 2,
+      "timestamp": "2026-12-31T03:09:09.389920Z",
+      "branch": "commit-chef/test-list-uploads-fbece9bb"
     }
   }
 }
