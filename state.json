@@ -91,6 +91,16 @@
       "timestamp": "2026-12-30T03:04:23.893191Z",
       "branch": null
     },
+    "f90cc7d0a4bacf4df9b95e10d0e197f28227e22d771217babe7091e46e4aa4b3": {
+      "code_hash": "f90cc7d0a4bacf4df9b95e10d0e197f28227e22d771217babe7091e46e4aa4b3",
+      "file_path": "app/api/v1/endpoints/health_records.py",
+      "qualname": "delete_upload",
+      "status": "test_failed",
+      "reason": "Test generation error: Generated test code has invalid Python syntax at line 31: invalid syntax -> 'with patch(\"app.api.v1.endpoints.health_records._resolve_user\", new_callable=AsyncMock) as mock_resolve,'",
+      "attempts": 3,
+      "timestamp": "2027-01-01T03:19:11.536571Z",
+      "branch": null
+    },
     "fbece9bb54cc1580f30db2988dd15eeaeae30dccf5baa7b63aa95eacb4d84de6": {
       "code_hash": "fbece9bb54cc1580f30db2988dd15eeaeae30dccf5baa7b63aa95eacb4d84de6",
       "file_path": "app/api/v1/endpoints/health_records.py",
