@@ -1,6 +1,16 @@
 {
   "version": 1,
   "entries": {
+    "0b90a32b18d1ba2f5c17f2c514d39d2f1346a5379977f49e0e8f9834ce10ce69": {
+      "code_hash": "0b90a32b18d1ba2f5c17f2c514d39d2f1346a5379977f49e0e8f9834ce10ce69",
+      "file_path": "app/api/v1/endpoints/health_records.py",
+      "qualname": "get_labs_timeline",
+      "status": "test_pr_open",
+      "reason": "Covers normal lab results timeline retrieval, filtering by test_name, empty results, and correct async handling without invalid syntax or markdown formatting.",
+      "attempts": 3,
+      "timestamp": "2027-01-02T02:57:38.004553Z",
+      "branch": "commit-chef/test-get-labs-timeline-0b90a32b"
+    },
     "1be6892af5b160a1ebb26ba59e3651230e49c8133d8e1375733e43cd0172ef8d": {
       "code_hash": "1be6892af5b160a1ebb26ba59e3651230e49c8133d8e1375733e43cd0172ef8d",
       "file_path": "app/api/v1/endpoints/auth.py",
